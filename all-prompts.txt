@@ -1,0 +1,28 @@
+NSE MCP questions for Claude
+Video: https://youtu.be/b_X4Lb9lLmo
+More: https://github.com/niftyscanner/nse-mcp-claude-prompts
+Example questions, not advice. Change the date or the share name to ask your own.
+
+=== HINGLISH ===
+
+1. NSE History se 20 November 2026 ka sundar market dashboard banao, chat mein hi: NIFTY 50 close aur badlav, main stocks kitne badhe aur gire, India VIX, aur sectors ka bar chart. Stock ke naam nahi. Labels Roman Hinglish mein.
+
+2. NSE History se 20 November 2026 tak ke 12 mahine ka NIFTY 50 ka line chart banao. Sabse upar aur sabse neeche ka din mark karo. Labels Roman Hinglish mein.
+
+3. NSE History se RELIANCE aur NIFTY 50 ka 20 November 2026 tak ke 12 mahine ka ek chart banao. Dono ko 100 se shuru karo taaki compare ho sake. Labels Roman Hinglish mein. Buy ya sell ki salah nahi.
+
+4. RELIANCE ko 20 November 2026 tak ke data se gehra samjhao, 5 steps mein, ek table: 50 din ka average, volume, delivery, 52-week high se doori, dividend ya bonus. Har step mein: number, aur iska matlab ek line mein. Buy ya sell nahi.
+
+5. Reliance ka 25 October 2024 aur 28 October 2024 ka closing price NSE History se batao. Itna farak kyun hai? Bonus ya split check karo, aur ek chhota chart banao. Roman Hinglish mein.
+
+=== ENGLISH ===
+
+1. Using NSE History, make a neat market dashboard for 20 November 2026, right here in the chat: the NIFTY 50 close and its change, how many of the main stocks rose and how many fell, India VIX, and a bar chart of the sectors. Do not name any stocks. Write the labels in simple English.
+
+2. Using NSE History, draw a line chart of NIFTY 50 for the 12 months up to 20 November 2026. Mark the highest day and the lowest day. Write the labels in simple English.
+
+3. Using NSE History, draw one chart of RELIANCE and NIFTY 50 for the 12 months up to 20 November 2026. Start both at 100 so they can be compared. Write the labels in simple English. No buy or sell advice.
+
+4. Explain RELIANCE in depth with data up to 20 November 2026, in 5 steps, in one table: 50-day average, volume, delivery, distance from the 52-week high, dividend or bonus. For each step give the number and what it means in one line. No buy or sell.
+
+5. Using NSE History, tell me the closing price of Reliance on 25 October 2024 and on 28 October 2024. Why is the gap so big? Check for a bonus or a split, and draw a small chart. Write in simple English.
